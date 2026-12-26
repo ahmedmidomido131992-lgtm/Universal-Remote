@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip project
         run: |
-          unzip -o UniversalRemote_x5f_Kotlin_x5f_V3.zip
+          unzip -o UniversalRemote_x5f_V4_x5f_FIXED.zip
           ls -la
           ls -la UniversalRemoteKotlin
       - uses: actions/setup-java@v4
