@@ -8,10 +8,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Unzip project
+      - name: Unzip newest project
         run: |
-          unzip -o UniversalRemote_x5f_V7_x5f_FIXED.zip
-          ls -la
+          ZIP=$(ls UniversalRemote_x5f_V*.zip | sort -V | tail -1)
+          echo "Building $ZIP"
+          unzip -o "$ZIP"
           ls -la UniversalRemoteKotlin
       - uses: actions/setup-java@v4
         with:
